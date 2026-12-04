@@ -72,7 +72,19 @@ author:
   youtube          : # Username
   zhihu            : # URL
 
+  zhihu            : # URL
 
+
+# Front-page "open to positions" box
+job_search:
+  enabled : true    # set to false to hide the box
+  title   : "On the job market from 2027"
+  text    : "I expect to submit my DPhil by September 2027 and am seeking postdoctoral and research positions in universities, non-profits and government institutions. My focus is on evidence-based conservation, meaning, evidence synthesis, causal inference, and impact evaluation of conservation programmes and policies. I would be glad to hear about relevant opportunities or collaborations!"
+  cv_link : "/cv/"  # leave blank to drop the CV link
+
+
+# Site Settings
+teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
