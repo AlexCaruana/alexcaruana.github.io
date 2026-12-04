@@ -1,0 +1,7 @@
+{% if site.job_search.enabled %}
+<div class="job-callout" role="note">
+  <p class="job-callout__title">{{ site.job_search.title }}</p>
+  <p>{{ site.job_search.text }}</p>
+  <p><a href="mailto:{{ site.author.email }}">Get in touch</a>{% if site.job_search.cv_link %} · <a href="{{ site.job_search.cv_link | relative_url }}">View my CV</a>{% endif %}</p>
+</div>
+{% endif %}
