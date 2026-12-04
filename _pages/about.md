@@ -8,6 +8,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include job-search.html %}
+
 Welcome! I am a DPhil (PhD) student at University of Oxford's [Interdisciplinary Centre for Conservation Science](https://iccs.org.uk/), supervised by Professor [Joseph Bull](https://www.biology.ox.ac.uk/people/joseph-bull) and funded through Oxford's [Clarendon Scholarship](https://www.ox.ac.uk/clarendon). Prior to joining Prof. Bull's lab,
 I completed my dual master's degree in Sustainable Forest and Nature Management, specialized in Conservation Biology at the [University of Copenhagen](https://studies.ku.dk/masters/sustainable-forest-and-nature-management/) and [Bangor University](https://www.bangor.ac.uk/courses/postgraduate-taught/sustainable-forest-and-nature-management-sufonama-erasmus-mundus-course), supervised by Professor [Julia P. G. Jones](https://www.bangor.ac.uk/staff/sens/julia-patricia-gordon-jones-010356/en). I obtained my bachelor's degree in Environmental Engineering from Malta's College of Arts, Science and Technology.
 
