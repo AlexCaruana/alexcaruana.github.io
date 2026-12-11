@@ -61,7 +61,13 @@
   p { margin: 0 0 0.5em 0; }
   p:last-child { margin-bottom: 0; }
 }
+
 /* Status notes under project abstracts, e.g. "accepted for publication" */
 .pub-note {
   color: $link-color;
+}
+
+/* Smaller body text on the About page */
+.about-text {
+  font-size: 0.9em;
 }
