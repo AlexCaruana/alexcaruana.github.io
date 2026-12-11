@@ -51,12 +51,6 @@
   font-size: 0.8em;
   line-height: 1.5;
 
-  @include breakpoint($large) {
-    float: right;
-    width: 28em;
-    margin: 0 0 1em 1.5em;
-  }
-
   .job-callout__title { font-weight: bold; margin: 0 0 0.4em 0; }
   p { margin: 0 0 0.5em 0; }
   p:last-child { margin-bottom: 0; }
