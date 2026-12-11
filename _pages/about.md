@@ -10,6 +10,7 @@ redirect_from:
 
 {% include job-search.html %}
 
+<div class="about-text" markdown="1">
 Welcome! I am a DPhil (PhD) student at University of Oxford's [Interdisciplinary Centre for Conservation Science](https://iccs.org.uk/), supervised by Professor [Joseph Bull](https://www.biology.ox.ac.uk/people/joseph-bull) and funded through Oxford's [Clarendon Scholarship](https://www.ox.ac.uk/clarendon). Prior to joining Prof. Bull's lab,
 I completed my dual master's degree in Sustainable Forest and Nature Management, specialized in Conservation Biology at the [University of Copenhagen](https://studies.ku.dk/masters/sustainable-forest-and-nature-management/) and [Bangor University](https://www.bangor.ac.uk/courses/postgraduate-taught/sustainable-forest-and-nature-management-sufonama-erasmus-mundus-course), supervised by Professor [Julia P. G. Jones](https://www.bangor.ac.uk/staff/sens/julia-patricia-gordon-jones-010356/en). I obtained my bachelor's degree in Environmental Engineering from Malta's College of Arts, Science and Technology.
 
@@ -36,3 +37,4 @@ incentivize this work. The decisions these studies inform are only as reliable a
 The rapid adoption of Causal Inference in Conservation Science has exposed a significant gap between its use and its rigorous application. Current impact evaluations exhibit substantial heterogeneity in their methodological transparency, frequently overlooking essential components like estimand specification, the treatment-assignment mechanism, and explicit discussion of the causal assumptions and their tenability. This chapter addresses this gap by proposing a standardized framework to guide the design and reporting of such studies. We ultimately aim for this framework to be useful for researchers, journal editors, and practitioners, as it would demystify methodological choices and facilitate a critical assessment of an study’s inferential validity, without being prescriptive to specific designs.
 
 If you're also interested in these area, do feel free to get in touch!
+</div>
